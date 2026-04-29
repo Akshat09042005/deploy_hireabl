@@ -6,8 +6,8 @@ import {
   updateEmployeeProfileController,
   updateEmployeeProfessionalController,
   updateEmployeeEmployerController,
-} from '../controllers/employee.controller'
-import { verifyJWT } from '../middleware/verifyJWT'
+} from '../controllers/employee.controller.js'
+import { verifyJWT } from '../middleware/verifyJWT.js'
 
 const router = express.Router()
 

@@ -1,7 +1,7 @@
 import { Request, Response, NextFunction } from 'express'
-import { updateEmployerOnboarding } from '../services/employer.service'
-import { AuthenticatedRequest } from '../middleware/verifyJWT'
-import { sendSuccess, sendError } from '../utils/response'
+import { updateEmployerOnboarding } from '../services/employer.service.js'
+import { AuthenticatedRequest } from '../middleware/verifyJWT.js'
+import { sendSuccess, sendError } from '../utils/response.js'
 
 export async function updateEmployerOnboardingController(
   req: Request,

@@ -3,8 +3,8 @@ import {
   GOOGLE_CALLBACK_URL, 
   MICROSOFT_CALLBACK_URL,
   LINKEDIN_CALLBACK_URL 
-} from '../services/passport.service'
-import { generateToken } from '../utils/jwt'
+} from '../services/passport.service.js'
+import { generateToken } from '../utils/jwt.js'
 
 const FRONTEND_URL = process.env.FRONTEND_URL || 'http://localhost:5173'
 const AUTH_SUCCESS_URL = `${FRONTEND_URL}/auth-success`

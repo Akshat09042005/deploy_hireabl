@@ -1,7 +1,7 @@
 import { Request, Response, NextFunction } from 'express'
-import { createEmployee, updateEmployeeProfile, updateEmployeeProfessional } from '../services/employee.service'
-import { AuthenticatedRequest } from '../middleware/verifyJWT'
-import { sendSuccess, sendError } from '../utils/response'
+import { createEmployee, updateEmployeeProfile, updateEmployeeProfessional } from '../services/employee.service.js'
+import { AuthenticatedRequest } from '../middleware/verifyJWT.js'
+import { sendSuccess, sendError } from '../utils/response.js'
 
 
 export async function createEmployeeController(req: Request, res: Response, next: NextFunction) {
@@ -123,8 +123,8 @@ export async function updateEmployeeEmployerController(
       ceoEmail,
     } = req.body
 
-    const { prisma } = await import('../utils/prisma')
-    const { sendManagerVerificationEmail } = await import('../services/email.service')
+    const { prisma } = await import('../utils/prisma.js')
+    const { sendManagerVerificationEmail } = await import('../services/email.service.js')
 
     const dbUser = await prisma.user.findUnique({ where: { id: userId } })
     if (!dbUser) {

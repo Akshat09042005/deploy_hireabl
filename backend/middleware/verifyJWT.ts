@@ -1,6 +1,6 @@
 import { NextFunction, Request, Response } from 'express'
-import { verifyToken } from '../utils/jwt'
-import { sendError } from '../utils/response'
+import { verifyToken } from '../utils/jwt.js'
+import { sendError } from '../utils/response.js'
 
 type JwtUser = {
   id: string

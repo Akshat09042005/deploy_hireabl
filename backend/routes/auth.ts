@@ -7,12 +7,12 @@ import {
   microsoftCallbackController,
   linkedinCallbackController,
   oauthDebugController,
-} from '../controllers/auth.controller'
+} from '../controllers/auth.controller.js'
 import {
   sendOtpController,
   verifyOtpController,
-} from '../controllers/otp.controller'
-import { oauthLimiter, otpLimiter, verifyOtpLimiter } from '../middleware/rateLimiters'
+} from '../controllers/otp.controller.js'
+import { oauthLimiter, otpLimiter, verifyOtpLimiter } from '../middleware/rateLimiters.js'
 
 const router = express.Router()
 const FRONTEND_URL = process.env.FRONTEND_URL || 'http://localhost:5173'

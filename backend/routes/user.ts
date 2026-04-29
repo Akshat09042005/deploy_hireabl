@@ -1,8 +1,8 @@
 import express from 'express'
 import { Request, Response } from 'express'
-import { AuthenticatedRequest } from '../middleware/verifyJWT'
-import { prisma } from '../utils/prisma'
-import { sendError } from '../utils/response'
+import { AuthenticatedRequest } from '../middleware/verifyJWT.js'
+import { prisma } from '../utils/prisma.js'
+import { sendError } from '../utils/response.js'
 
 const router = express.Router()
 

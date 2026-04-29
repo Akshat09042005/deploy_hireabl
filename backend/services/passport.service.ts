@@ -2,7 +2,7 @@ import { Strategy as GoogleStrategy, Profile as GoogleProfile } from 'passport-g
 import { Strategy as MicrosoftStrategy } from 'passport-microsoft'
 import OAuth2Strategy from 'passport-oauth2'
 import { PassportStatic } from 'passport'
-import { findOrCreateOAuthUser } from './auth.service'
+import { findOrCreateOAuthUser } from './auth.service.js'
 
 
 

@@ -1,7 +1,7 @@
 import express from 'express'
 import { Request, Response } from 'express'
-import { AuthenticatedRequest } from '../middleware/verifyJWT'
-import { updateEmployerOnboardingController } from '../controllers/employer.controller'
+import { AuthenticatedRequest } from '../middleware/verifyJWT.js'
+import { updateEmployerOnboardingController } from '../controllers/employer.controller.js'
 
 const router = express.Router()
 

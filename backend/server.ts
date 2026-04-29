@@ -15,7 +15,7 @@ import { notFound } from './middleware/notFound.js'
 import { errorHandler } from './middleware/errorHandler.js'
 
 // ✅ IMPORTANT: only ONE PORT (number)
-const PORT = Number(process.env.PORT) || 5051
+const PORT = 5051
 const FRONTEND_URL = process.env.FRONTEND_URL || 'http://localhost:5173'
 
 const app: Application = express()
